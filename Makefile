@@ -1,4 +1,4 @@
-VERSION = 0.1.3
+VERSION = 0.1.4
 
 all: core-rules binding-js-build
 
@@ -49,7 +49,7 @@ publish:
 		bindings/js/package.json
 	@git commit -m "chore: release v$(VERSION) 🔥"
 	@git tag v$(VERSION)
-	@git-cliff -o CHANGELOG.md
+	@git-cliff --offline -o CHANGELOG.md
 	@git tag -d v$(VERSION)
 	@git add CHANGELOG.md
 	@git commit --amend --no-edit

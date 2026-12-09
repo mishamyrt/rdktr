@@ -2,6 +2,21 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.1.4](https://github.com/mishamyrt/rdktr/compare/v0.1.3..v0.1.4) - 2026-12-09
+
+### 🚀 Features
+
+- Stabilize node loading
+- Expand rules
+
+### 🐛 Bug Fixes
+
+- Correctly handle balanced multilingual
+
+### ⚡ Performance
+
+- Reconcile cards and optimize highlight rendering
+
 ## [0.1.3](https://github.com/mishamyrt/rdktr/compare/v0.1.2..v0.1.3) - 2026-07-20
 
 ### 🚀 Features
